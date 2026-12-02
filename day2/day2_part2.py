@@ -1,4 +1,4 @@
-fl = open("./day2/day2_part1.txt", "r", encoding = "UTF-8")
+fl = open("./day2/day2_part1_google.txt", "r", encoding = "UTF-8")
 ll = fl.readlines()
 fl.close()
 seqe = "roygbv"
