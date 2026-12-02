@@ -1,4 +1,4 @@
-fl = open("./day1/day1_part1.txt", "r", encoding = "UTF-8")
+fl = open("./day1/day1_part1_new.txt", "r", encoding = "UTF-8")
 ll = fl.readlines()
 fl.close()
 nms = [int(x.strip()) for x in ll]
