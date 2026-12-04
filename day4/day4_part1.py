@@ -7,8 +7,6 @@ for la in [ll, l2j]:
     for l in la:
         l2 = l.strip()
         for ix in range(1, len(l2) + 1):
-            l0 = l2[:ix]
-            l3 = (l0 * ((len(l2) + ix * (len(l2) % ix) - len(l2) % ix) // ix))[:len(l2)]
             cor = True
             for ix2 in range(len(l2)):
                 for ix3 in range(ix2 + ix, len(l2), ix):
@@ -17,14 +15,7 @@ for la in [ll, l2j]:
                         break
                 if not cor:
                     break
-            if not cor:
-                continue
-            for ix2 in range(len(l2)):
-                if l2[ix2] != "?" and l3[ix2] != "?" and l2[ix2] != l3[ix2]:
-                    cor = False
-                    break
             if cor:
-                #print(ix, l2, l3, l0)
                 sm += ix
                 break
     print(sm)
